@@ -1,0 +1,38 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+nav {
+  background-color: #61bdff;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: rgb(0, 0, 0);
+  margin-right: 15px;
+  text-decoration: none;
+  
+}
+nav a:hover {
+  color: #ffd700;
+}
+.books {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  width: 250px;
+}
+
+.books-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}

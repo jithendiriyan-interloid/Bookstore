@@ -1,0 +1,17 @@
+<p class="notice"><%= notice %></p>
+
+<div class="book-details">
+  <h1><%= @book.book %></h1>
+
+  <p><strong>Author:</strong> <%= @book.author %></p>
+
+  <p><strong>Description:</strong> <%= @book.description %></p>
+
+  <p><strong>Price:</strong> ₹<%= @book.price %></p>
+
+  <div class="actions">
+    <%= link_to "Edit", edit_book_path(@book), class: "btn" %>
+    <%= link_to "Back", books_path, class: "btn" %>
+    <%= button_to "Delete", @book, method: :delete, class: "btn delete-btn" %>
+  </div>
+</div>
